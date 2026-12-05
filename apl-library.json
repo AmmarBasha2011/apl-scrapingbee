@@ -1,0 +1,20 @@
+{
+  "name": "scrapingbee",
+  "package": "scrapingbee",
+  "version": "1.0.0",
+  "title": "مكتبة scrapingbee — مكتبة scrapingbee للغة APL للغة APL",
+  "description": "مكتبة scrapingbee للغة APL. كلمات عربية للغة APL تلف حزمة scrapingbee.",
+  "entry": "scrapingbee_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scrapingbee"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scrapingbee"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scrapingbee"
+}
